@@ -1,5 +1,5 @@
-import { StyleSheet, Text, View } from 'react-native'
 import React from 'react'
+import { StyleSheet, Text, View } from 'react-native'
 
 const FlatCard = () => {
   return (
@@ -43,10 +43,10 @@ const styles = StyleSheet.create({
         margin: 8,
     },
     cardOne: {
-        backgroundColor: 'red'
+        backgroundColor: 'red',
     },
     cardTwo: {
-        backgroundColor: 'blue'
+        backgroundColor: 'blue',
     },
     cardThree: {
         backgroundColor: 'green'

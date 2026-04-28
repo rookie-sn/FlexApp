@@ -1,5 +1,5 @@
-import { ScrollView, StyleSheet, Text, View } from 'react-native'
 import React from 'react'
+import { ScrollView, StyleSheet, Text, View } from 'react-native'
 
 export default function ElevatedCards() {
   return (
@@ -49,8 +49,8 @@ const styles = StyleSheet.create({
     },
     ElevatedCard: {
         backgroundColor: 'white',
-        elevation: 5,
-        shadowOffset: { width: 1, height: 1 },
+        elevation: 10,
+        shadowOffset: { width: 5, height: 5 },
         shadowColor: 'black',
         shadowOpacity: 0.3,
         shadowRadius: 5,

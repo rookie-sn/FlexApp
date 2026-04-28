@@ -1,7 +1,8 @@
-import { ScrollView, Text, View } from "react-native";
+import { ScrollView } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import FlatCard from "./FlatCard";
 import ElevatedCards from "./ElevatedCards";
+import FlatCard from "./FlatCard";
+import FancyCards from "./FancyCards";
 
 export default function Index() {
   return (
@@ -9,6 +10,7 @@ export default function Index() {
       <ScrollView>
         <FlatCard />
         <ElevatedCards />
+        <FancyCards />
       </ScrollView>
     </SafeAreaView>
   );
